@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+venv/
+emotion_env/
+__pycache__/
+*.pyc
